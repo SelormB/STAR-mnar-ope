@@ -304,7 +304,7 @@ The pipeline ran on two clusters. Each Slurm array task writes one `sim_XXX.rds`
 
 1. **Clone:**
    ```
-   git clone https://github.com/SelormB/STAR-mnar-ope.git
+   git clone https://github.com/SelormBuaka/STAR-mnar-ope.git
    ```
 2. **Software:** R 4.4 with `data.table`, `ranger`, `rpart`, `FNN` and `ggplot2` (installed by the setup scripts).
 3. **Run the stages in order** (set your allocation in each script's `#SBATCH -A` line):
@@ -355,7 +355,7 @@ Run notes: scenario-7 tasks (25 replications with STAR-EM at K = 1 and K = 2) to
 
 Citation metadata are in [`CITATION.cff`](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
-> Buaka, S. (2026). *STAR: A sensitivity-analysis framework for off-policy evaluation when mobile health rewards are missing not at random* [Computer software]. https://github.com/SelormB/STAR-mnar-ope
+> Buaka, S. (2026). *STAR: A sensitivity-analysis framework for off-policy evaluation when mobile health rewards are missing not at random* [Computer software]. https://github.com/SelormBuaka/STAR-mnar-ope
 
 ---
 
